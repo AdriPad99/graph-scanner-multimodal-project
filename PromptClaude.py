@@ -7,11 +7,11 @@ from GraphResponseModel import GraphResponseModel
 load_dotenv()
 api_key = os.getenv("ANTHROPIC_API_KEY")
 
-claude = instructor.from_anthropic(anthropic.AsyncAnthropic(api_key=api_key))
+claude = instructor.from_anthropic(anthropic.AsyncAnthropic(api_key=api_key), mode=instructor.Mode.ANTHROPIC_REASONING_TOOLS)
 
 async def prompt_claude(chat_history: list[dict], image_byte_stream: str | None = None, extension_type: str | None = None, user_input: str | None = None) -> dict:
     
-    MODEL = "claude-sonnet-4-5"
+    MODEL = "claude-sonnet-5-6"
     MAX_TOKENS = 1096
     
     if not chat_history:

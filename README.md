@@ -5,7 +5,7 @@ A multimodal CLI tool that uses Claude's vision capabilities to analyze graph im
 ## What it does
 
 1. Opens a file picker dialog for you to select a graph image
-2. Sends the image to Claude (claude-sonnet-4-5) which identifies and describes the graph
+2. Sends the image to Claude (claude-sonnet-5-6) which identifies and describes the graph
 3. Enters a chat loop where you can ask follow-up questions about the graph
 
 Supported image formats: PNG, JPG/JPEG, GIF, BMP, WEBP
